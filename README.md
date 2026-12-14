@@ -28,6 +28,4 @@ En Windows:
 gradlew.bat build
 ```
 
-## Autor
 
-Ian Fuentes Bastida — [GitHub](https://github.com/ianfb37)
